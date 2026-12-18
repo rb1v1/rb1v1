@@ -15,3 +15,5 @@ This is where I'll be sharing my past projects, current experiments, and new ide
 - I play the piano
 - I love coffee and matcha lattes
 - Biographies are my favorite genre to read
+
+Contact Info: madamefounder@proton.me

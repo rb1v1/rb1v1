@@ -1,4 +1,4 @@
-### Hey there! 👋
+# Hey there! 👋
 
 I'm [Rim](https://github.com/rb1v1), a cybersecurity founder and researcher.
 
